@@ -6,7 +6,7 @@ description: Builds code test-first with pstack's tdd workflow, writing one fail
 # Test-Driven Development
 
 Adapted from obra/superpowers (MIT) at 8ca22db; its license is in the subaud starter repo at LICENSES/superpowers.
-Uses pstack (MIT, Lauren Tan) from harness/pstack/claude-code/skills in this repo.
+Uses pstack (MIT, Lauren Tan) from harness/pstack/claude-code/skills in jawhnycooke/plugins, cloned at `~/.local/share/pstack-fork`; "this repo" below means that clone.
 
 Follow pstack's tdd skill (`harness/pstack/claude-code/skills/tdd/SKILL.md`; `/pstack:tdd` in Claude Code) for each test: understand the behavior, choose the narrowest executable check the codebase already uses, write the failing test, watch it fail for the intended reason, make the smallest change, watch it pass. pstack's tdd is written for bug fixes; here the same workflow runs once per behavior a plan asks for too. Judge each test by pstack's principle-test-behavior-not-implementation.
 

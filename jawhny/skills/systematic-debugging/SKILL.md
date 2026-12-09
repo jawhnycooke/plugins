@@ -6,7 +6,7 @@ description: Finds the root cause of a bug before fixing it, with pstack's why (
 # Systematic Debugging
 
 Adapted from obra/superpowers (MIT) at 8ca22db; its license is in the subaud starter repo at LICENSES/superpowers.
-Uses pstack (MIT, Lauren Tan) from harness/pstack/claude-code/skills in this repo.
+Uses pstack (MIT, Lauren Tan) from harness/pstack/claude-code/skills in jawhnycooke/plugins, cloned at `~/.local/share/pstack-fork`; "this repo" below means that clone.
 
 Find the root cause before attempting a fix. A fix aimed at the symptom moves the failure somewhere else, and each guess that half-works makes the next one harder to read. pstack's principle-fix-root-causes says what a root cause is: the first place the system did something it should not do. Propose a fix only once Phase 1 has told you what is failing and why, for simple-looking bugs too.
 

@@ -6,7 +6,7 @@ description: Handles code review findings, from pstack's interrogate or any revi
 # Receiving Code Review
 
 Adapted from obra/superpowers (MIT) at 8ca22db; its license is in the subaud starter repo at LICENSES/superpowers.
-Uses pstack (MIT, Lauren Tan) from harness/pstack/claude-code/skills in this repo.
+Uses pstack (MIT, Lauren Tan) from harness/pstack/claude-code/skills in jawhnycooke/plugins, cloned at `~/.local/share/pstack-fork`; "this repo" below means that clone.
 
 A review is evidence to check, not a list of orders. Verify each finding against the code before acting on it, then sort it.
 

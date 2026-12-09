@@ -6,7 +6,7 @@ description: Executes an approved implementation plan the pstack way, building i
 # Executing Plans
 
 Adapted from obra/superpowers (MIT) at 8ca22db; its license is in the subaud starter repo at LICENSES/superpowers.
-Uses pstack (MIT, Lauren Tan) from harness/pstack/claude-code/skills in this repo.
+Uses pstack (MIT, Lauren Tan) from harness/pstack/claude-code/skills in jawhnycooke/plugins, cloned at `~/.local/share/pstack-fork`; "this repo" below means that clone.
 
 pstack skills named here are folders under `harness/pstack/claude-code/skills/` in this repo (`/pstack:<name>` in Claude Code; in Claude Code read pstack's `docs/harness/claude-code.md` once first, which maps pstack's Cursor names). Open each one and follow it; this file only says how they fit the plan and diazo.
 
